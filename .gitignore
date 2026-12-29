@@ -1,0 +1,19 @@
+# Build outputs
+/dist/
+*.exe
+*.out
+*.test
+
+# Coverage
+coverage.txt
+coverage.html
+
+# Local session maps
+*.clipguard.json
+.clipguard/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
